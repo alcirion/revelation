@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revelation 4 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .toggle { display: flex; justify-content: center; align-items: center; gap: 0.5rem; margin: 1.25rem 0 0.6rem; flex-wrap: wrap; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
+    .toggle button { font-family: inherit; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .toggle button:hover { background: #f0eeea; }
+    .toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .legend { text-align: center; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); margin: 0 auto 0.4rem; max-width: 760px; }
+    .legend.gr { display: none; }
+    body[data-view="greek"] .legend.gr, body[data-view="both"] .legend.gr { display: block; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .verse { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    .latin, .greek { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english, .english-gr { font-size: 1.3rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    .vm { color: #a0522d; font-weight: 700; font-size: 1.3em; line-height: 1; }
+    .greek, .english-gr { display: none; }
+    body[data-view="greek"] .greek, body[data-view="greek"] .english-gr, body[data-view="both"] .greek, body[data-view="both"] .english-gr { display: block; }
+    body[data-view="greek"] .latin, body[data-view="greek"] .english { display: none; }
+    body[data-view="both"] .english-gr { border-left: 3px solid #c9b88a; padding-left: 0.75rem; }
+    body[data-view="both"] .english { border-left: 3px solid #9bb3c4; padding-left: 0.75rem; }
+    body[data-view="both"] .greek { margin-top: 0.35rem; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+<body data-view="latin">
+  <header>
+    <h1>Book of Revelation — Chapter 4</h1>
+    <p class="subtitle">Literal translations from the Latin Vulgate and the Greek · Parallel edition</p>
+  </header>
+  <div class="toggle"><span>Show:</span><button type="button" data-view="latin">Latin</button><button type="button" data-view="greek">Greek</button><button type="button" data-view="both">Both</button></div>
+  <p class="legend gr">Greek: SBL Greek New Testament. <span class="vm">°</span> marks a word with a textual variant; <span class="vm">[ ]</span> enclose a variant phrase (SBL’s variant signs).</p>
+  <p class="legend gr">In “Both”, the blue-ruled English is from the Latin, the gold-ruled English from the Greek.</p>
+  <div class="nav">
+    <a href="revelation_ch03.html">← Previous</a>
+    <a href="../index.html">Index</a>
+    <a href="revelation_ch05.html">Next →</a>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>post haec vidi et ecce ostium apertum in caelo et vox prima quam audivi tamquam tubae loquentis mecum dicens ascende huc et ostendam tibi quae oportet fieri post haec</div><div class="english"><span class="verse-num">1</span><span class="t">After these things I saw, and behold, a door opened in heaven, and the first voice which I heard, as of a trumpet speaking with me, saying: Come up here, and I will show you what things must be done after these things.</span></div><div class="greek" lang="grc"><span class="verse-num">1</span>Μετὰ ταῦτα εἶδον, καὶ ἰδοὺ θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ, καὶ ἡ φωνὴ ἡ πρώτη ἣν ἤκουσα ὡς σάλπιγγος λαλούσης μετʼ ἐμοῦ, λέγων· Ἀνάβα ὧδε, καὶ δείξω σοι ἃ δεῖ γενέσθαι. μετὰ ταῦτα</div><div class="english-gr"><span class="verse-num">1</span><span class="t">After these things I saw, and look, a door opened in heaven, and the first voice which I heard as of a trumpet speaking with me, saying: Come up here, and I will show you what things it is necessary to happen after these things.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>statim fui in spiritu et ecce sedis posita erat in caelo et supra sedem sedens</div><div class="english"><span class="verse-num">2</span><span class="t">Immediately I was in the spirit, and behold, a seat was placed in heaven, and upon the seat one sitting.</span></div><div class="greek" lang="grc"><span class="verse-num">2</span><span class="vm" title="textual variant" data-sbl="⸀">°</span>εὐθέως ἐγενόμην ἐν πνεύματι· καὶ ἰδοὺ θρόνος ἔκειτο ἐν τῷ οὐρανῷ, καὶ ἐπὶ τὸν θρόνον καθήμενος,</div><div class="english-gr"><span class="verse-num">2</span><span class="t">Immediately I came to be in spirit; and look, a throne was set in heaven, and upon the throne one sitting,</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>et qui sedebat similis erat aspectui lapidis iaspidis et sardini et iris erat in circuitu sedis similis visioni zmaragdinae</div><div class="english"><span class="verse-num">3</span><span class="t">And he who sat was like in appearance to a stone of jasper and sardine, and a rainbow was around the seat, like in sight to an emerald.</span></div><div class="greek" lang="grc"><span class="verse-num">3</span><span class="vm" title="textual variant" data-sbl="⸂">[</span>καὶ ὁ καθήμενος<span class="vm" title="textual variant" data-sbl="⸃">]</span> ὅμοιος ὁράσει λίθῳ ἰάσπιδι καὶ σαρδίῳ, καὶ ἶρις κυκλόθεν τοῦ θρόνου <span class="vm" title="textual variant" data-sbl="⸂">[</span>ὅμοιος ὁράσει σμαραγδίνῳ<span class="vm" title="textual variant" data-sbl="⸃">]</span>.</div><div class="english-gr"><span class="verse-num">3</span><span class="t">and the one sitting like in appearance to a jasper stone and sardius, and a rainbow around the throne like in appearance to an emerald.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>et in circuitu sedis sedilia viginti quattuor et super thronos viginti quattuor seniores sedentes circumamictos vestimentis albis et in capitibus eorum coronas aureas</div><div class="english"><span class="verse-num">4</span><span class="t">And around the seat were twenty-four seats, and upon the thrones twenty-four elders sitting, clothed around with white garments, and on their heads golden crowns.</span></div><div class="greek" lang="grc"><span class="verse-num">4</span>καὶ κυκλόθεν τοῦ θρόνου <span class="vm" title="textual variant" data-sbl="⸀">°</span>θρόνοι εἴκοσι τέσσαρες, καὶ ἐπὶ τοὺς <span class="vm" title="textual variant" data-sbl="⸀">°</span>θρόνους εἴκοσι τέσσαρας πρεσβυτέρους καθημένους περιβεβλημένους <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἐν ἱματίοις λευκοῖς, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν στεφάνους χρυσοῦς.</div><div class="english-gr"><span class="verse-num">4</span><span class="t">And around the throne twenty-four thrones, and upon the thrones twenty-four elders sitting, having been clothed in white garments, and upon their heads golden crowns.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>et de throno procedunt fulgura et voces et tonitrua et septem lampades ardentes ante thronum quae sunt septem spiritus Dei</div><div class="english"><span class="verse-num">5</span><span class="t">And from the throne proceed lightnings and voices and thunders, and seven lamps burning before the throne, which are the seven spirits of God.</span></div><div class="greek" lang="grc"><span class="verse-num">5</span>καὶ ἐκ τοῦ θρόνου ἐκπορεύονται ἀστραπαὶ καὶ φωναὶ καὶ βρονταί· καὶ ἑπτὰ λαμπάδες πυρὸς καιόμεναι ἐνώπιον τοῦ θρόνου, <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἅ εἰσιν <span class="vm" title="textual variant" data-sbl="⸀">°</span>τὰ ἑπτὰ πνεύματα τοῦ θεοῦ,</div><div class="english-gr"><span class="verse-num">5</span><span class="t">And out of the throne go forth lightnings and voices and thunders; and seven torches of fire burning before the throne, which are the seven spirits of God,</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>et in conspectu sedis tamquam mare vitreum simile cristallo et in medio sedis et in circuitu sedis quattuor animalia plena oculis ante et retro</div><div class="english"><span class="verse-num">6</span><span class="t">And in the sight of the seat, as it were a sea of glass like crystal, and in the midst of the seat and around the seat four living creatures full of eyes before and behind.</span></div><div class="greek" lang="grc"><span class="verse-num">6</span>καὶ ἐνώπιον τοῦ θρόνου ὡς θάλασσα ὑαλίνη ὁμοία κρυστάλλῳ. Καὶ ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσαρα ζῷα γέμοντα ὀφθαλμῶν ἔμπροσθεν καὶ ὄπισθεν·</div><div class="english-gr"><span class="verse-num">6</span><span class="t">and before the throne as a glassy sea like crystal. And in the midst of the throne and around the throne four living creatures full of eyes in front and behind;</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>et animal primum simile leoni et secundum animal simile vitulo et tertium animal habens faciem quasi hominis et quartum animal simile aquilae volanti</div><div class="english"><span class="verse-num">7</span><span class="t">And the first living creature like a lion, and the second living creature like a calf, and the third living creature having a face as of a man, and the fourth living creature like an eagle flying.</span></div><div class="greek" lang="grc"><span class="verse-num">7</span>καὶ τὸ ζῷον τὸ πρῶτον ὅμοιον λέοντι, καὶ τὸ δεύτερον ζῷον ὅμοιον μόσχῳ, καὶ τὸ τρίτον ζῷον <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἔχων <span class="vm" title="textual variant" data-sbl="⸂">[</span>τὸ πρόσωπον ὡς<span class="vm" title="textual variant" data-sbl="⸃">]</span> ἀνθρώπου, καὶ τὸ τέταρτον ζῷον ὅμοιον ἀετῷ πετομένῳ·</div><div class="english-gr"><span class="verse-num">7</span><span class="t">and the first living creature like a lion, and the second living creature like a calf, and the third living creature having a face as of a man, and the fourth living creature like a flying eagle;</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>et quattuor animalia singula eorum habebant alas senas et in circuitu et intus plena sunt oculis et requiem non habent die et nocte dicentia sanctus sanctus sanctus Dominus Deus omnipotens qui erat et qui est et qui venturus est</div><div class="english"><span class="verse-num">8</span><span class="t">And the four living creatures each of them had six wings, and around and within they are full of eyes, and they have no rest day and night, saying: Holy, holy, holy, Lord God almighty, who was and who is and who is to come.</span></div><div class="greek" lang="grc"><span class="verse-num">8</span>καὶ τὰ τέσσαρα ζῷα, ἓν <span class="vm" title="textual variant" data-sbl="⸂">[</span>καθʼ ἓν<span class="vm" title="textual variant" data-sbl="⸃">]</span> <span class="vm" title="textual variant" data-sbl="⸀">°</span>αὐτῶν <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἔχων ἀνὰ πτέρυγας ἕξ, κυκλόθεν καὶ ἔσωθεν γέμουσιν ὀφθαλμῶν· καὶ ἀνάπαυσιν οὐκ ἔχουσιν ἡμέρας καὶ νυκτὸς λέγοντες· Ἅγιος ἅγιος ἅγιος κύριος, ὁ θεός, ὁ παντοκράτωρ, ὁ ἦν καὶ ὁ ὢν καὶ ὁ ἐρχόμενος.</div><div class="english-gr"><span class="verse-num">8</span><span class="t">and the four living creatures, each one of them having six wings apiece, around and within are full of eyes; and they have no rest day and night, saying: Holy, holy, holy, Lord, the God, the all-ruler, who was and who is and who is coming.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>et cum darent illa animalia gloriam et honorem et benedictionem sedenti super thronum viventi in saecula saeculorum</div><div class="english"><span class="verse-num">9</span><span class="t">And when those living creatures would give glory and honor and blessing to him sitting upon the throne, living for ages of ages,</span></div><div class="greek" lang="grc"><span class="verse-num">9</span>καὶ ὅταν <span class="vm" title="textual variant" data-sbl="⸀">°</span>δώσουσιν τὰ ζῷα δόξαν καὶ τιμὴν καὶ εὐχαριστίαν τῷ καθημένῳ ἐπὶ <span class="vm" title="textual variant" data-sbl="⸂">[</span>τῷ θρόνῳ<span class="vm" title="textual variant" data-sbl="⸃">]</span>, τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων,</div><div class="english-gr"><span class="verse-num">9</span><span class="t">And whenever the living creatures give glory and honor and thanks to the one sitting upon the throne, to the one living into the ages of the ages,</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>procident viginti quattuor seniores ante sedentem in throno et adorabunt viventem in saecula saeculorum et mittent coronas suas ante thronum dicentes</div><div class="english"><span class="verse-num">10</span><span class="t">the twenty-four elders will fall down before him sitting on the throne and will worship him living for ages of ages, and will cast their crowns before the throne, saying:</span></div><div class="greek" lang="grc"><span class="verse-num">10</span>πεσοῦνται οἱ εἴκοσι τέσσαρες πρεσβύτεροι ἐνώπιον τοῦ καθημένου ἐπὶ τοῦ θρόνου, καὶ προσκυνήσουσιν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων, καὶ βαλοῦσιν τοὺς στεφάνους αὐτῶν ἐνώπιον τοῦ θρόνου, λέγοντες·</div><div class="english-gr"><span class="verse-num">10</span><span class="t">the twenty-four elders will fall before the one sitting upon the throne, and will worship the one living into the ages of the ages, and will throw their crowns before the throne, saying:</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>dignus es Domine et Deus noster accipere gloriam et honorem et virtutem quia tu creasti omnia et propter voluntatem tuam erant et creata sunt</div><div class="english"><span class="verse-num">11</span><span class="t">Worthy are you, Lord and our God, to receive glory and honor and power, because you created all things, and on account of your will they were and have been created.</span></div><div class="greek" lang="grc"><span class="verse-num">11</span>Ἄξιος εἶ, ὁ κύριος καὶ ὁ θεὸς <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἡμῶν, λαβεῖν τὴν δόξαν καὶ τὴν τιμὴν καὶ τὴν δύναμιν, ὅτι σὺ ἔκτισας <span class="vm" title="textual variant" data-sbl="⸀">°</span>τὰ πάντα, καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν.</div><div class="english-gr"><span class="verse-num">11</span><span class="t">Worthy are you, our Lord and God, to receive the glory and the honor and the power, because you created all things, and because of your will they were and were created.</span></div></div>
+  </main>
+  <div class="nav">
+    <a href="revelation_ch03.html">← Previous</a>
+    <a href="../index.html">Index</a>
+    <a href="revelation_ch05.html">Next →</a>
+  </div>
+<script>
+(function () {
+  var KEY = 'revelation-view';
+  function set(v) {
+    document.body.setAttribute('data-view', v);
+    document.querySelectorAll('.toggle button').forEach(function (b) { b.classList.toggle('active', b.dataset.view === v); });
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+  }
+  var v = 'latin';
+  try { var s = localStorage.getItem(KEY); if (s === 'greek' || s === 'both' || s === 'latin') v = s; } catch (e) {}
+  document.querySelectorAll('.toggle button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.view); }); });
+  set(v);
+})();
+</script><script src="../corrections.js"></script></body>
+</html>

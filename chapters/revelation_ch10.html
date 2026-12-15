@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revelation 10 — Parallel Latin / English</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bellefair&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f7; --text: #1a1a1a; --muted: #5c5c5c; --border: #e0ddd6; --accent: #2c3e50; --latin-bg: #f4f2ee; --btn-bg: #fff; --btn-active: #2c3e50; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Bellefair', Georgia, serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 2rem 1rem 4rem; max-width: 1000px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 2rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--border); }
+    h1 { font-size: 1.8rem; font-weight: 400; margin-bottom: 0.3rem; }
+    .subtitle { font-size: 0.9rem; color: var(--muted); font-style: italic; font-family: 'Source Sans 3', system-ui, sans-serif; }
+    .toggle { display: flex; justify-content: center; align-items: center; gap: 0.5rem; margin: 1.25rem 0 0.6rem; flex-wrap: wrap; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; color: var(--muted); }
+    .toggle button { font-family: inherit; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1.15rem; border: 1px solid var(--border); background: var(--btn-bg); color: var(--accent); border-radius: 6px; cursor: pointer; }
+    .toggle button:hover { background: #f0eeea; }
+    .toggle button.active { background: var(--btn-active); color: #fff; border-color: var(--btn-active); }
+    .legend { text-align: center; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.8rem; color: var(--muted); margin: 0 auto 0.4rem; max-width: 760px; }
+    .legend.gr { display: none; }
+    body[data-view="greek"] .legend.gr, body[data-view="both"] .legend.gr { display: block; }
+    .nav { text-align: center; margin: 1rem 0 1.5rem; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.9rem; }
+    .nav a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+    .nav a:hover { text-decoration: underline; }
+    .verse { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem 1.75rem; margin-bottom: 1.4rem; padding-bottom: 1.4rem; border-bottom: 1px solid var(--border); }
+    .verse:last-child { border-bottom: none; }
+    .latin, .greek { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 0.96rem; line-height: 1.6; background: var(--latin-bg); padding: 0.8rem 1rem; border-radius: 6px; }
+    .english, .english-gr { font-size: 1.3rem; line-height: 1.7; }
+    .verse-num { font-weight: 600; color: var(--muted); font-size: 0.85em; margin-right: 0.3em; }
+    .vm { color: #a0522d; font-weight: 700; font-size: 1.3em; line-height: 1; }
+    .greek, .english-gr { display: none; }
+    body[data-view="greek"] .greek, body[data-view="greek"] .english-gr, body[data-view="both"] .greek, body[data-view="both"] .english-gr { display: block; }
+    body[data-view="greek"] .latin, body[data-view="greek"] .english { display: none; }
+    body[data-view="both"] .english-gr { border-left: 3px solid #c9b88a; padding-left: 0.75rem; }
+    body[data-view="both"] .english { border-left: 3px solid #9bb3c4; padding-left: 0.75rem; }
+    body[data-view="both"] .greek { margin-top: 0.35rem; }
+    footer { margin-top: 2.5rem; text-align: center; font-size: 0.85rem; color: var(--muted); font-family: 'Source Sans 3', system-ui, sans-serif; }
+    @media (max-width: 700px) { .verse { grid-template-columns: 1fr; gap: 0.65rem; } }
+  </style>
+<body data-view="latin">
+  <header>
+    <h1>Book of Revelation — Chapter 10</h1>
+    <p class="subtitle">Literal translations from the Latin Vulgate and the Greek · Parallel edition</p>
+  </header>
+  <div class="toggle"><span>Show:</span><button type="button" data-view="latin">Latin</button><button type="button" data-view="greek">Greek</button><button type="button" data-view="both">Both</button></div>
+  <p class="legend gr">Greek: SBL Greek New Testament. <span class="vm">°</span> marks a word with a textual variant; <span class="vm">[ ]</span> enclose a variant phrase (SBL’s variant signs).</p>
+  <p class="legend gr">In “Both”, the blue-ruled English is from the Latin, the gold-ruled English from the Greek.</p>
+  <div class="nav">
+    <a href="revelation_ch09.html">← Previous</a>
+    <a href="../index.html">Index</a>
+    <a href="revelation_ch11.html">Next →</a>
+  </div>
+  <main>
+      <div class="verse"><div class="latin"><span class="verse-num">1</span>et vidi alium angelum fortem descendentem de caelo amictum nube et iris in capite eius et facies eius erat ut sol et pedes eius tamquam columna ignis</div><div class="english"><span class="verse-num">1</span><span class="t">And I saw another strong angel descending from heaven, clothed with a cloud, and a rainbow on his head, and his face was as the sun and his feet like a pillar of fire,</span></div><div class="greek" lang="grc"><span class="verse-num">1</span>Καὶ εἶδον <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἄλλον ἄγγελον ἰσχυρὸν καταβαίνοντα ἐκ τοῦ οὐρανοῦ, περιβεβλημένον νεφέλην, καὶ ἡ ἶρις ἐπὶ <span class="vm" title="textual variant" data-sbl="⸂">[</span>τὴν κεφαλὴν<span class="vm" title="textual variant" data-sbl="⸃">]</span> αὐτοῦ, καὶ τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος, καὶ οἱ πόδες αὐτοῦ ὡς στῦλοι πυρός,</div><div class="english-gr"><span class="verse-num">1</span><span class="t">And I saw another strong angel coming down out of heaven, clothed in a cloud, and the rainbow upon his head, and his face as the sun, and his feet as pillars of fire,</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">2</span>et habebat in manu sua libellum apertum et posuit pedem suum dextrum supra mare sinistrum autem super terram</div><div class="english"><span class="verse-num">2</span><span class="t">and he had in his hand a little book open; and he set his right foot upon the sea, and the left upon the earth,</span></div><div class="greek" lang="grc"><span class="verse-num">2</span>καὶ ἔχων ἐν τῇ χειρὶ αὐτοῦ <span class="vm" title="textual variant" data-sbl="⸀">°</span>βιβλαρίδιον ἠνεῳγμένον. καὶ ἔθηκεν τὸν πόδα αὐτοῦ τὸν δεξιὸν ἐπὶ τῆς θαλάσσης, τὸν δὲ εὐώνυμον ἐπὶ τῆς γῆς,</div><div class="english-gr"><span class="verse-num">2</span><span class="t">and having in his hand a little book opened. And he set his right foot upon the sea, and the left upon the earth,</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">3</span>et clamavit voce magna quemadmodum cum leo rugit et cum clamasset locuta sunt septem tonitrua voces suas</div><div class="english"><span class="verse-num">3</span><span class="t">and cried with a great voice, as when a lion roars; and when he had cried, the seven thunders spoke their voices.</span></div><div class="greek" lang="grc"><span class="verse-num">3</span>καὶ ἔκραξεν φωνῇ μεγάλῃ ὥσπερ λέων μυκᾶται. καὶ ὅτε ἔκραξεν, ἐλάλησαν αἱ ἑπτὰ βρονταὶ τὰς ἑαυτῶν φωνάς.</div><div class="english-gr"><span class="verse-num">3</span><span class="t">and cried out in a great voice just as a lion roars. And when he cried out, the seven thunders spoke their own voices.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">4</span>et cum locuta fuissent septem tonitrua scripturus eram et audivi vocem de caelo dicentem signa quae locuta sunt septem tonitrua et noli ea scribere</div><div class="english"><span class="verse-num">4</span><span class="t">And when the seven thunders had spoken, I was about to write; and I heard a voice from heaven saying: Seal up the things which the seven thunders have spoken, and do not write them.</span></div><div class="greek" lang="grc"><span class="verse-num">4</span>καὶ ὅτε ἐλάλησαν αἱ ἑπτὰ βρονταί, ἤμελλον γράφειν· καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ λέγουσαν· Σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς.</div><div class="english-gr"><span class="verse-num">4</span><span class="t">And when the seven thunders spoke, I was about to write; and I heard a voice out of heaven saying: Seal what the seven thunders spoke, and do not write them.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">5</span>et angelum quem vidi stantem supra mare et supra terram levavit manum suam ad caelum</div><div class="english"><span class="verse-num">5</span><span class="t">And the angel whom I saw standing upon the sea and upon the earth lifted up his hand to heaven,</span></div><div class="greek" lang="grc"><span class="verse-num">5</span>καὶ ὁ ἄγγελος, ὃν εἶδον ἑστῶτα ἐπὶ τῆς θαλάσσης καὶ ἐπὶ τῆς γῆς, ἦρεν τὴν χεῖρα αὐτοῦ τὴν δεξιὰν εἰς τὸν οὐρανόν,</div><div class="english-gr"><span class="verse-num">5</span><span class="t">And the angel, whom I saw standing upon the sea and upon the earth, lifted his right hand to heaven,</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">6</span>et iuravit per viventem in saecula saeculorum qui creavit caelum et ea quae in illo sunt et terram et ea quae in ea sunt et mare et quae in eo sunt quia tempus amplius non erit</div><div class="english"><span class="verse-num">6</span><span class="t">and swore by him who lives for ages of ages, who created heaven and those things which are in it, and the earth and those things which are in it, and the sea and those things which are in it, that time will be no longer;</span></div><div class="greek" lang="grc"><span class="verse-num">6</span>καὶ <span class="vm" title="textual variant" data-sbl="⸀">°</span>ὤμοσεν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων, ὃς ἔκτισεν τὸν οὐρανὸν καὶ τὰ ἐν αὐτῷ καὶ τὴν γῆν καὶ τὰ ἐν αὐτῇ καὶ τὴν θάλασσαν καὶ τὰ ἐν αὐτῇ, ὅτι χρόνος οὐκέτι ἔσται·</div><div class="english-gr"><span class="verse-num">6</span><span class="t">and swore by the one living into the ages of the ages, who created heaven and the things in it and the earth and the things in it and the sea and the things in it, that time will be no longer;</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">7</span>sed in diebus vocis septimi angeli cum coeperit tuba canere et consummabitur mysterium Dei sicut evangelizavit per servos suos prophetas</div><div class="english"><span class="verse-num">7</span><span class="t">but in the days of the voice of the seventh angel, when he begins to sound the trumpet, the mystery of God will be consummated, as he has evangelized through his servants the prophets.</span></div><div class="greek" lang="grc"><span class="verse-num">7</span>ἀλλʼ ἐν ταῖς ἡμέραις τῆς φωνῆς τοῦ ἑβδόμου ἀγγέλου, ὅταν μέλλῃ σαλπίζειν, καὶ ἐτελέσθη τὸ μυστήριον τοῦ θεοῦ, ὡς εὐηγγέλισεν τοὺς <span class="vm" title="textual variant" data-sbl="⸂">[</span>ἑαυτοῦ δούλους<span class="vm" title="textual variant" data-sbl="⸃">]</span> τοὺς προφήτας.</div><div class="english-gr"><span class="verse-num">7</span><span class="t">but in the days of the voice of the seventh angel, whenever he is about to sound, then the mystery of God was completed, as he announced as good news to his own servants the prophets.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">8</span>et vox quam audivi de caelo iterum loquentem mecum et dicentem vade accipe librum apertum de manu angeli stantis supra mare et supra terram</div><div class="english"><span class="verse-num">8</span><span class="t">And the voice which I heard from heaven again speaking with me and saying: Go, take the open book from the hand of the angel standing upon the sea and upon the earth.</span></div><div class="greek" lang="grc"><span class="verse-num">8</span>Καὶ ἡ φωνὴ ἣν ἤκουσα ἐκ τοῦ οὐρανοῦ, πάλιν <span class="vm" title="textual variant" data-sbl="⸀">°</span>λαλοῦσαν μετʼ ἐμοῦ καὶ <span class="vm" title="textual variant" data-sbl="⸀">°</span>λέγουσαν· Ὕπαγε λάβε τὸ <span class="vm" title="textual variant" data-sbl="⸀">°</span>βιβλίον τὸ ἠνεῳγμένον ἐν τῇ χειρὶ τοῦ ἀγγέλου τοῦ ἑστῶτος ἐπὶ τῆς θαλάσσης καὶ ἐπὶ τῆς γῆς.</div><div class="english-gr"><span class="verse-num">8</span><span class="t">And the voice which I heard out of heaven, again speaking with me and saying: Go, take the book opened in the hand of the angel standing upon the sea and upon the earth.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">9</span>et abii ad angelum dicens ei ut daret mihi librum et dicit mihi accipe et devora illum et faciet amaricare ventrem tuum sed in ore tuo erit dulce tamquam mel</div><div class="english"><span class="verse-num">9</span><span class="t">And I went to the angel, saying to him that he should give me the book; and he says to me: Take and devour it, and it will make your belly bitter, but in your mouth it will be sweet as honey.</span></div><div class="greek" lang="grc"><span class="verse-num">9</span>καὶ <span class="vm" title="textual variant" data-sbl="⸀">°</span>ἀπῆλθα πρὸς τὸν ἄγγελον λέγων αὐτῷ δοῦναί μοι τὸ <span class="vm" title="textual variant" data-sbl="⸀">°</span>βιβλαρίδιον. καὶ λέγει μοι· Λάβε καὶ κατάφαγε αὐτό, καὶ πικρανεῖ σου τὴν κοιλίαν, ἀλλʼ ἐν τῷ στόματί σου ἔσται γλυκὺ ὡς μέλι.</div><div class="english-gr"><span class="verse-num">9</span><span class="t">And I went away to the angel, saying to him to give me the little book. And he says to me: Take and eat it up, and it will make your belly bitter, but in your mouth it will be sweet as honey.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">10</span>et accepi librum de manu angeli et devoravi eum et erat in ore meo tamquam mel dulce et cum devorassem eum amaricatus est venter meus</div><div class="english"><span class="verse-num">10</span><span class="t">And I took the book from the hand of the angel and devoured it, and it was in my mouth sweet as honey; and when I had devoured it, my belly was made bitter.</span></div><div class="greek" lang="grc"><span class="verse-num">10</span>καὶ ἔλαβον τὸ <span class="vm" title="textual variant" data-sbl="⸀">°</span>βιβλαρίδιον ἐκ τῆς χειρὸς τοῦ ἀγγέλου καὶ κατέφαγον αὐτό, καὶ ἦν ἐν τῷ στόματί μου ὡς μέλι γλυκύ· καὶ ὅτε ἔφαγον αὐτό, ἐπικράνθη ἡ κοιλία μου.</div><div class="english-gr"><span class="verse-num">10</span><span class="t">And I took the little book from the hand of the angel and ate it up, and it was in my mouth as sweet honey; and when I ate it, my belly was made bitter.</span></div></div>
+      <div class="verse"><div class="latin"><span class="verse-num">11</span>et dicunt mihi oportet te iterum prophetare populis et gentibus et linguis et regibus multis</div><div class="english"><span class="verse-num">11</span><span class="t">And they say to me: You must prophesy again to peoples and nations and tongues and many kings.</span></div><div class="greek" lang="grc"><span class="verse-num">11</span>Καὶ λέγουσίν μοι· Δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς <span class="vm" title="textual variant" data-sbl="⸀">°</span>καὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς.</div><div class="english-gr"><span class="verse-num">11</span><span class="t">And they say to me: It is necessary for you to prophesy again upon peoples and nations and tongues and many kings.</span></div></div>
+  </main>
+  <div class="nav">
+    <a href="revelation_ch09.html">← Previous</a>
+    <a href="../index.html">Index</a>
+    <a href="revelation_ch11.html">Next →</a>
+  </div>
+<script>
+(function () {
+  var KEY = 'revelation-view';
+  function set(v) {
+    document.body.setAttribute('data-view', v);
+    document.querySelectorAll('.toggle button').forEach(function (b) { b.classList.toggle('active', b.dataset.view === v); });
+    try { localStorage.setItem(KEY, v); } catch (e) {}
+  }
+  var v = 'latin';
+  try { var s = localStorage.getItem(KEY); if (s === 'greek' || s === 'both' || s === 'latin') v = s; } catch (e) {}
+  document.querySelectorAll('.toggle button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.view); }); });
+  set(v);
+})();
+</script><script src="../corrections.js"></script></body>
+</html>
